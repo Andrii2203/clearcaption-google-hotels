@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clearcaption-hotels"
+version = "0.1.0"
+description = "Google Hotels prices from Python for your dates: every booking site (Booking.com, Expedia, Agoda, official site), price calendar, reviews."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "ClearCaption" }]
+dependencies = ["requests>=2.20"]
+keywords = ["google-hotels", "hotel-prices", "hotels", "scraper", "rate-parity", "price-comparison", "travel", "apify"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Internet"]
+
+[project.scripts]
+clearcaption-hotels = "clearcaption_hotels:main"
+
+[project.urls]
+Homepage = "https://apify.com/clearcaption/google-hotels-scraper"
+Repository = "https://github.com/Andrii2203/clearcaption-google-hotels"
+
+[tool.setuptools]
+py-modules = ["clearcaption_hotels"]

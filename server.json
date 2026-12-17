@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Andrii2203/clearcaption-google-hotels",
+  "title": "ClearCaption: Google Hotels Prices (via official Apify MCP)",
+  "description": "Google Hotels prices for your dates on every booking site, price calendar, reviews",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/clearcaption/google-hotels-scraper",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=clearcaption/google-hotels-scraper"
+    }
+  ]
+}
