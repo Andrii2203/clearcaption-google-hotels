@@ -1,4 +1,6 @@
 # clearcaption-hotels — Google Hotels prices from Python
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-andrii2203-clearcaption-google-hotels-515d8b4f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-andrii2203-clearcaption-google-hotels-515d8b4f)
+
 
 Hotel prices for your dates as plain Python dicts, with the price on **every booking site Google compares**: Booking.com, Expedia, Agoda, the hotel's own site and others. Runs on Apify ([Google Hotels Scraper](https://apify.com/clearcaption/google-hotels-scraper)), so you need no browser and no proxies.
 
